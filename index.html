@@ -1831,15 +1831,15 @@ function calcFee() {
 
   const adults = am + af;
   const kids   = km + kf;
-  const total  = (adults * 30) + (kids * 20);  // age 0-5 = $0
+  const total  = (adults * 35) + (kids * 35);  // age 0-5 = $0
 
   const bd = document.getElementById('rsvpFeeBreakdown');
   const fa = document.getElementById('rsvpFeeAmount');
   if (!bd || !fa) return;
 
   const parts = [];
-  if (adults > 0) parts.push(`${adults} adult${adults>1?'s':''} × $30 = <strong>$${adults*30}</strong>`);
-  if (kids   > 0) parts.push(`${kids} kid${kids>1?'s':''} (5–18) × $20 = <strong>$${kids*20}</strong>`);
+  if (adults > 0) parts.push(`${adults} adult${adults>1?'s':''} × $35 = <strong>$${adults*30}</strong>`);
+  if (kids   > 0) parts.push(`${kids} kid${kids>1?'s':''} (5–18) × $35 = <strong>$${kids*20}</strong>`);
   if (baby   > 0) parts.push(`${baby} child${baby>1?'ren':''} (0–5) = <strong>Free</strong>`);
   bd.innerHTML = parts.join('<br>');
   fa.textContent = `$${total}`;
